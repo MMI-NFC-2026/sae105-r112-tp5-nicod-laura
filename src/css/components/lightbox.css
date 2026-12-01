@@ -7,6 +7,11 @@ img[data-full-img] {
 }
 
 #lightbox {
+    padding: 30px;
+    border: 4px solid navy;
+     border-radius: 12px;
+    background: white;
+
 }
 #lightbox[open] {
   animation: backdropOpen 600ms;
