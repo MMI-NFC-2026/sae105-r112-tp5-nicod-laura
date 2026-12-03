@@ -1,6 +1,7 @@
-- nom :
-- prénom :
-- URL Netlify :
+- nom : NICOD
+- prénom : Laura
+- URL Netlify : 
+imaginative-bubblegum-f16207.netlify.app
 
 # Travail
 
